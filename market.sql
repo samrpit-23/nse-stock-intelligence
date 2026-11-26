@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS daily_prices(symbol text, trading_date date, open double precision, high double precision, low double precision, close double precision, adjusted_close double precision, volume bigint, PRIMARY KEY(symbol,trading_date));
